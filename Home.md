@@ -5,6 +5,5 @@ In this wiki page, I'll be explaining why I found [freeCodeCamp](https://github.
 
 The repo has a code of conduct which makes it easier for guests to comply with the rules determined by freeCodeCamp so that a friendly environment can be maintained. 
 
-_**### ABOUT THE REPO'S STATS**_
-
+_**### ABOUT THE REPO STATS **_
 Currently, there are 271 open and 17,385 closed issues in the repo. The repo has a contributing guideline so that issues can be handled in an organized way. Each issue has a label so people can identify what the issue is about. If users face a problem when doing a practise or an idea to make the repo even better, they can create an issue. 
