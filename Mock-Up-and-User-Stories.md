@@ -1,6 +1,6 @@
 ## Login Page
 
-**Scenario # 1 - Direct login for announce an upcoming event**
+**Scenario # 1 - Direct Login to Announce an Upcoming Event**
 
 **Persona:** Marco, a professional event organizer specializing in tech conferences.
 
@@ -30,5 +30,17 @@
 ![image](https://github.com/EnesAkkal/SWE-573-Ismail-Enes-Akkal/assets/101901945/938d3a97-3ccf-4f8f-a1e6-79779a766c07)
 
 ## Home Page
+
+**Scenario # 3 - Discovering New Communities**
+
+**Persona:** Leo, a curious explorer always on the lookout for new interests and hobbies.
+
+**Goal:**Log into the app to discover and join new community forums that match his interest.
+
+**User Journey:** 
+1. Leo decides it's time to broaden his horizons by discovering new forums within his favorite app
+2. He enters the app using his credentials and clicks the "login" button.
+3. Once logged in, Leo is taken directly to the homepage, where a list of forums, from "Finance and Economy" to "Health and Fitness," is displayed.
+
 
 ![image](https://github.com/EnesAkkal/SWE-573-Ismail-Enes-Akkal/assets/101901945/30039826-239d-4cd3-9200-d90f80a2fe04)
