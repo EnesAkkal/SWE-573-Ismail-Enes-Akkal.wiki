@@ -55,3 +55,4 @@ This document outlines the system requirements for a Community App designed to f
 1. Users shall have the capability to create posts, each with a title, associated tag, and an image.
 1. Users shall be able to attach images or files upon preference when creating a post.
 1. Users shall be able to edit or delete their own posts and comments.
+1. The system shall denote mandatory fields with an asterisk (*) and highlight them in red if they are left empty.
