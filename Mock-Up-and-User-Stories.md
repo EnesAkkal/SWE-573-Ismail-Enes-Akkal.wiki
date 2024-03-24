@@ -35,7 +35,7 @@
 
 **Persona:** Leo, a curious explorer always on the lookout for new interests and hobbies.
 
-**Goal:**Log into the app to discover and join new community forums that match his interest.
+**Goal:** Log into the app to discover and join new community forums that match his interest.
 
 **User Journey:** 
 1. Leo decides it's time to broaden his horizons by discovering new forums within his favorite app
