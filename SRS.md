@@ -23,7 +23,7 @@ This document outlines the system requirements for a Community App designed to f
 1. The system shall allow joining to a private community only through invitations sent by the community owner or moderator.
 1. Users shall have the ability to report inappropriate content or behavior for review by the moderator and community owner.
 
-### **Content Management**
+### **Content Archieve**
 
 1. The system shall archive the community posts and its contents.
 
