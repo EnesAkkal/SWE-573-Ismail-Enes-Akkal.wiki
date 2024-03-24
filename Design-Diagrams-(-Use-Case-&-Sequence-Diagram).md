@@ -1,4 +1,4 @@
-##  DESCRIPTION
+##  Description
 Use case and sequence diagram of the Community App can be found below seperately.
 
 ## **Use Case Diagram for the Community App**
