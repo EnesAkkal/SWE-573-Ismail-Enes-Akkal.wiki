@@ -1,8 +1,8 @@
 | Deliverable    | Location |
 | -------- | ------- |
 | Deliverables  |    |
-| Mock Up Designs |     |
-| SRS    |     |
-| Deployment URL   |     |
-| Project Repository    |     |
+| Mock Up Designs and User Stories |  https://github.com/EnesAkkal/SWE-573-Ismail-Enes-Akkal/wiki/Mock-Up-and-User-Stories   |
+| SRS    |  https://github.com/EnesAkkal/SWE-573-Ismail-Enes-Akkal/wiki/SRS   |
+| Deployment URL   |  http://35.209.224.209:3000/   |
+| Project Repository    | https://github.com/EnesAkkal/SWE-573-Ismail-Enes-Akkal    |
 
